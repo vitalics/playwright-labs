@@ -258,6 +258,16 @@ importers:
         specifier: 1.57.0
         version: 1.57.0
 
+  packages/fixture-adaptive-reporter:
+    dependencies:
+      '@playwright-labs/reporter-adaptive':
+        specifier: workspace:*
+        version: link:../reporter-adaptive
+    devDependencies:
+      '@playwright/test':
+        specifier: 1.57.0
+        version: 1.57.0
+
   packages/fixture-ajv-ts:
     dependencies:
       '@playwright/test':
@@ -579,6 +589,12 @@ importers:
       tsup:
         specifier: ^8.0.0
         version: 8.5.1(jiti@2.4.2)(postcss@8.5.23)(tsx@4.21.0)(typescript@5.9.3)(yaml@2.8.3)
+
+  packages/reporter-adaptive:
+    devDependencies:
+      '@playwright/test':
+        specifier: 1.57.0
+        version: 1.57.0
 
   packages/reporter-core:
     devDependencies:
